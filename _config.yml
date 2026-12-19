@@ -23,29 +23,29 @@ timezone:
 
 title: 林喜煌                         # the main title
 
-tagline: 这里是林喜煌的个人网页～   # it will display as the sub-title
+tagline: 人工智能教育 · 多模态教育大模型 · STEM 教育   # it will display as the sub-title
 
 description: >-                        # used by seo meta and the atom feed
-    这是通过Chirpy主题配置而成的
+    林喜煌（Xihuang Lin）的个人主页：上海交通大学科学与技术教育（国优计划）硕士，研究方向为人工智能教育、多模态教育大模型与 STEM 课程开发；展示教育背景、学术论文、教学实践、竞赛荣誉与影像记录。
 
 # fill in the protocol & hostname for your site, e.g., 'https://username.github.io'
-url: ''
+url: 'https://luciferrrrrrrrrrrrrr.github.io'
 
 github:
   username: Luciferrrrrrrrrrrrrr             # change to your github username
 
 twitter:
-  username: twitter_username            # change to your twitter username
+  username:                                # no twitter account
 
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: Lucifer
-  email: Lucifersemail@163.com             # change to your email address
+  name: 林喜煌 (Xihuang Lin)
+  email: XihuangLIN@163.com             # change to your email address
   links:
     # The first element serves as the copyright owner's link
-    - https://twitter.com/username      # change to your twitter homepage
-    - https://github.com/username       # change to your github homepage
+    - https://github.com/Luciferrrrrrrrrrrrrr
+
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
